@@ -1,5 +1,7 @@
 # scaffold-cot-probe
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 对 [xiaobright/modeltest](https://github.com/xiaobright/modeltest) 中 DeepSeek V4 Pro scaffold 实验的独立复核。
 本仓库脚本测量 LLM agent 的 **scaffold**（persona 文本、工具目录、工具命名、注入位置、推理档位）如何改变其
 思维链轨迹（`we` 共同体 vs `let me` 自我风格）、产物质量与墙钟/token 成本。
@@ -78,4 +80,4 @@ retries, and DSH-style batched tool execution.
 
 ## License
 
-MIT
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)
